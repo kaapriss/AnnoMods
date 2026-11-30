@@ -197,8 +197,8 @@
       <Template>Trigger</Template>
       <Values>
         <Standard>
-          <GUID>2143505929</GUID>
-          <Name>intermediate moderate 3.0 - 1 - Workers Industry Modules</Name>
+          <GUID>2143506091</GUID>
+          <Name>intermediate moderate 3.0 - 1</Name>
         </Standard>
         <Trigger>
           <TriggerCondition>
@@ -229,6 +229,9 @@
                       <Item>
                         <Asset>2143505800</Asset>
                       </Item>
+                      <Item>
+                        <Asset>2143506086</Asset>
+                      </Item>
                     </UnlockAssets>
                   </ActionUnlockAsset>
                 </Values>
@@ -250,7 +253,7 @@
       <Values>
         <Standard>
           <GUID>2143505930</GUID>
-          <Name>intermediate moderate 3.0 - 1 - Workers Industry Modules</Name>
+          <Name>intermediate moderate 3.0 - creative</Name>
         </Standard>
         <Trigger>
           <TriggerCondition>
@@ -277,6 +280,9 @@
                       </Item>
                       <Item>
                         <Asset>2143505800</Asset>
+                      </Item>
+                      <Item>
+                        <Asset>2143506086</Asset>
                       </Item>
                     </UnlockAssets>
                   </ActionUnlockAsset>

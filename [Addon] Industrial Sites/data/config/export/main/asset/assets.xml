@@ -49,6 +49,14 @@
 2143506015 - Steam Explanation Text - Text
 2143506016 - Creative Trigger - Trigger
 2143506017 - Trigger - Trigger
+2143506086 - assetpool fish - AssetPool
+2143506087 - Fish Factory - FactoryBuilding7Modulable
+2143506088 - Fish Net Modules - FactoryBuildingModule7
+2143506089 - Fish Oil Factory - FactoryBuilding7Modulable 
+2143506090 - Fish Oil Module - FactoryBuildingModule7
+2143506091 - intermediate moderate 3.0 - 1 - Trigger
+2143506092 - FakeUI - Product
+2143506093 - Fish Oil Factory Cooperation - GuildhouseBuff
 
 2143505801 - UNUSED
 2143505804 - UNUSED
@@ -76,10 +84,12 @@
 2143505913 - UNUSED
 2143505914 - UNUSED
 2143505920 - UNUSED
+2143505929 - UNUSED
 -->
 <ModOps>
   <!-- Include Region -->
   <Include File="./tweaks.include.xml" />
+  <Include File="./fish.include.xml" />
   <Include File="./bricks.include.xml" />
   <Include File="./textiles.include.xml" />
   <Include File="./menu.include.xml" />

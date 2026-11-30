@@ -11,6 +11,12 @@
         <ConstructionCategory>
           <BuildingList>
             <Item>
+              <Building>2143506087</Building>
+            </Item>
+            <Item>
+              <Building>2143506089</Building>
+            </Item>
+            <Item>
               <Building>2143506019</Building>
             </Item>
             <Item>
@@ -204,6 +210,26 @@
         </Text>
       </Values>
     </Asset>
+    
+    <!-- START - FakeProduct - adjust UI for modular industries -->
+    <Asset>
+      <Template>Product</Template>
+      <Values>
+        <Standard>
+          <GUID>2143506092</GUID>
+          <Name>FakeProductUI</Name>
+        </Standard>
+        <Locked/>
+        <Product>
+          <DeltaOnly>1</DeltaOnly>
+          <IsAbstract>1</IsAbstract>
+          <AssociatedRegion>Moderate</AssociatedRegion>
+			    <HideInUI>1</HideInUI>
+        </Product>
+        <ExpeditionAttribute/>
+      </Values>
+    </Asset>
+    <!-- END - FakeProduct - adjust UI for modular industries -->
   </ModOp>
   <!-- END - Texts -->
 

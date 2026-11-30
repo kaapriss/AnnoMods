@@ -113,4 +113,19 @@
       <Text>This Lumberjack is exclusive to the Wood Mill building.</Text>
     </Text>
   </ModOp>
+  
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2143506088</GUID>
+      <Text>Fish Net</Text>
+    </Text>
+    <Text>
+      <GUID>2143506090</GUID>
+      <Text>[AssetData(101262) Text] Modules</Text>
+    </Text>
+    <Text>
+      <GUID>2143506093</GUID>
+      <Text>Co-operation: [AssetData(101262) Text]</Text>
+    </Text>
+  </ModOp>
 </ModOps>
