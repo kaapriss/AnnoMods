@@ -33,8 +33,6 @@
 2143505854 - Knitter Module - BuffFactoryModule
 2143505857 - Tapestry Module - BuffFactoryModule
 2143505644 - All Weavers - ItemEffectTargetPool
-2143505855 - Module - Cloth - GuildhouseBuff
-2143505858 - Module - Tapestry - GuildhouseBuff
 2143505929 - intermediate moderate 3.0 - 1 - Workers Industry Modules - Trigger
 2143505930 - intermediate moderate 3.0 - 1 - Workers Industry Modules - Trigger
 2143505899 - assetpool advanced wood - AssetPool
@@ -57,6 +55,8 @@
 2143506091 - intermediate moderate 3.0 - 1 - Trigger
 2143506092 - FakeUI - Product
 2143506093 - Fish Oil Factory Cooperation - GuildhouseBuff
+2143505855 - UNUSED
+2143505858 - UNUSED
 
 2143505801 - UNUSED
 2143505804 - UNUSED
