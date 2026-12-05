@@ -2,7 +2,7 @@
   <ModOp Type="add" Path="/TextExport/Texts">
     <Text>
       <GUID>2143505402</GUID>
-      <Text>Site industriel</Text>
+      <Text>Industrial Site</Text>
     </Text>
     <Text>
       <GUID>2143505404</GUID>
@@ -26,7 +26,96 @@
     </Text>
     <Text>
       <GUID>2143505555</GUID>
-      <Text>Boostable par les modules</Text>
+      <Text>Amélioré par les modules</Text>
+    </Text>
+  </ModOp>
+  
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2143505403</GUID>
+      <Text>Industries modulaires</Text>
+    </Text>
+    <Text>
+      <GUID>2143505620</GUID>
+      <Text>Un atelier supplémentaire dédié au textile.</Text>
+    </Text>
+    <Text>
+      <GUID>2143505631</GUID>
+      <Text>Filature industrielle</Text>
+    </Text>
+    <Text>
+      <GUID>2143505634</GUID>
+      <Text>Tapisserie industrielle</Text>
+    </Text>    
+    <Text>
+      <GUID>2143505854</GUID>
+      <Text>Atelier de filature</Text>
+    </Text>
+    <Text>
+      <GUID>2143505856</GUID>
+      <Text>[AssetData(2143505620) Text]
+      &lt;font overrideTextColor="true" color='#ffe4ad'&gt;&lt;b&gt;--> NOTE DE GAMEPLAY :&lt;/b&gt;&lt;/font&gt; Vous pouvez construire jusqu'à 4 modules. Si vous en avez déjà créé un, utilisez &lt;font overrideTextColor="true" color='#41dcd7'&gt;l'outil Copier&lt;/font&gt; pour placer les autres.
+      </Text>
+    </Text>
+    <Text>
+      <GUID>2143505857</GUID>
+      <Text>Atelier de tapisserie</Text>
+    </Text>
+    <Text>
+      <GUID>2143505859</GUID>
+      <Text>[AssetData(2143505620) Text]
+      &lt;font overrideTextColor="true" color='#ffe4ad'&gt;&lt;b&gt;--> NOTE DE GAMEPLAY :&lt;/b&gt;&lt;/font&gt; Vous pouvez construire jusqu'à 3 modules. Si vous en avez déjà créé un, utilisez &lt;font overrideTextColor="true" color='#41dcd7'&gt;l'outil Copierl&lt;/font&gt; pour placer les autres.
+      </Text>
+    </Text>
+  </ModOp>
+
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2143505801</GUID>
+      <Text>Entreprise : Bricks</Text>
+    </Text>
+    <Text>
+      <GUID>2143505803</GUID>
+      <Text>Briqueterie</Text>
+    </Text>
+    <Text>
+      <GUID>2143505805</GUID>
+      <Text>Fours à briqueterie</Text>
+    </Text>
+    <Text>
+      <GUID>2143505806</GUID>
+      <Text>Espace supplémentaire pour cuire et ranger les briques.</Text>
+    </Text>
+    <Text>
+      <GUID>2143505807</GUID>
+      <Text>Carrière d'argile de la Briqueterie</Text>
+    </Text>
+    <Text>
+      <GUID>2143505808</GUID>
+      <Text>Stockez les marchandises.</Text>
+    </Text>
+    <Text>
+      <GUID>2143505410</GUID>
+      <Text>Requiert la Carrière d'argile de la Briqueterie</Text>
+    </Text>
+    <Text>
+      <GUID>2143505810</GUID>
+      <Text>Brique prête à produire</Text>
+    </Text>
+  </ModOp>
+
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2143506019</GUID>
+      <Text>Scierie</Text>
+    </Text>   
+    <Text>
+      <GUID>2143506020</GUID>
+      <Text>Cabane de bûcheron</Text>
+    </Text>
+    <Text>
+      <GUID>2143506022</GUID>
+      <Text>Cette cabane de bûcheron est exclusive à la scierie.</Text>
     </Text>
   </ModOp>
 </ModOps>

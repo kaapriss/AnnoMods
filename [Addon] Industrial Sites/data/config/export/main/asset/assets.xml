@@ -1,6 +1,99 @@
+<!-- 
+2143505404 - Concrete Road - OrnamentalBuilding
+2143505405 - Industrial Gate Large - OrnamentalBuilding
+2143505406 - Industrial Barrier Gate - OrnamentalBuilding
+2143505407 - Industrial Barrier Gate Large - OrnamentalBuilding
+2143505402 - Mod Category Name - Text
+2143505555 - Factory Module Boostable Infotip - Text
+2143505400 - Creative Trigger - Trigger
+2143505900 - Workers - Unhide Ornaments - Trigger
+2143505901 - Workers - Unlock Ornaments - Trigger
+2143505800 - AssetPool Brickworks - AssetPool
+2143505803 - Brickworks - FactoryBuilding7Modulable
+2143505805 - Brickworks Modules - FactoryBuildingModule7
+2143505807 - Clayworks - BuffFactoryModule
+2143505410 - FakeInputBrickResource - Product
+2143505809 - Module - Brick - Container - EffectContainer
+2143505810 - Module - Brick - Buff - GuildhouseBuff
+2143505403 - Industrial Sites Menu - ConstructionCategory
+2143505806 - Brick Kiln Description - Text
+2143505808 - Clayworks Description - Text
+2143506025 - Clayworks - Infotip - InfoTip
+2143505599 - Textile Industry Module - Text
+2143505834 - Textile Industry - Description - Text
+2143505620 - Textile Module Description - Text
+2143505856 - Knitter Workshop - Gameplay Description - Text
+2143505859 - Tapestry Workshop - Gameplay Description - Text
+2143506021 - Wood Mill Lumberjack - Infotip - InfoTip
+2143506022 - Wood Mill Lumberjack - Gameplay Description - Text
+2143506024 - Woodworks Factories Description - Text
+2143505594 - assetpool modular textile - AssetPool
+2143505631 - Industrial Knitter - FactoryBuilding7
+2143505634 - Industrial Tapestry - FactoryBuilding7
+2143505854 - Knitter Module - BuffFactoryModule
+2143505857 - Tapestry Module - BuffFactoryModule
+2143505644 - All Weavers - ItemEffectTargetPool
+2143505929 - intermediate moderate 3.0 - 1 - Workers Industry Modules - Trigger
+2143505930 - intermediate moderate 3.0 - 1 - Workers Industry Modules - Trigger
+2143505899 - assetpool advanced wood - AssetPool
+2143506019 - Wood Mill - FactoryBuilding7Modulable
+2143506020 - Wood Mill Modules - FactoryBuildingModule7
+2143506010 - Steam Boiler - BuffFactoryModule
+2143506018 - Steam boiler chain - ProductionChain
+2143506012 - Steam Boiler Buff - GuildhouseBuff
+2143506013 - Steam Boiler Buff Explanation Description - Text
+2143506011 - Steam Boiler Description - Text
+2143506014 - Steam Possible Text - Text
+2143506015 - Steam Explanation Text - Text
+2143506016 - Creative Trigger - Trigger
+2143506017 - Trigger - Trigger
+2143506086 - assetpool fish - AssetPool
+2143506087 - Fish Factory - FactoryBuilding7Modulable
+2143506088 - Fish Net Modules - FactoryBuildingModule7
+2143506089 - Fish Oil Factory - FactoryBuilding7Modulable 
+2143506090 - Fish Oil Module - FactoryBuildingModule7
+2143506091 - intermediate moderate 3.0 - 1 - Trigger
+2143506092 - FakeUI - Product
+2143506093 - Fish Oil Factory Cooperation - GuildhouseBuff
+2143505855 - UNUSED
+2143505858 - UNUSED
+
+2143505801 - UNUSED
+2143505804 - UNUSED
+2143505811 - UNUSED
+2143506023 - UNUSED
+2143505599 - UNUSED
+2143505609 - UNUSED
+2143505611 - UNUSED
+2143505897 - UNUSED
+2143505898 - UNUSED
+2143505906 - UNUSED
+2143505907 - UNUSED
+2143505908 - UNUSED
+2143505915 - UNUSED
+2143505916 - UNUSED
+2143505917 - UNUSED
+2143505919 - UNUSED
+2143505921 - UNUSED
+2143505910 - UNUSED
+2143505911 - UNUSED
+2143505902 - UNUSED
+2143505903 - UNUSED
+2143505905 - UNUSED
+2143505909 - UNUSED
+2143505913 - UNUSED
+2143505914 - UNUSED
+2143505920 - UNUSED
+2143505929 - UNUSED
+-->
 <ModOps>
   <!-- Include Region -->
   <Include File="./tweaks.include.xml" />
+  <Include File="./fish.include.xml" />
+  <Include File="./bricks.include.xml" />
+  <Include File="./textiles.include.xml" />
+  <Include File="./menu.include.xml" />
+  <Include File="./wood.include.xml" />
   <Include File="./unlock.include.xml" />
   
   <!-- Industrial Menus -->
@@ -34,7 +127,7 @@
           <Standard>
             <GUID>2143505404</GUID>
             <Name>Concrete Road</Name>
-            <IconFilename>data/ui/2kimages/main/3dicons/khobs/icon_concrete_road.png</IconFilename>
+            <IconFilename>data/ui/2kimages/main/3dicons/icon_concrete_road.png</IconFilename>
             <InfoDescription>12751</InfoDescription>
           </Standard>
           <Blocking>
@@ -135,7 +228,7 @@
           <Standard>
             <GUID>2143505405</GUID>
             <Name>Industrial Gate Large</Name>
-            <IconFilename>data/ui/2kimages/main/3dicons/khobs/icon_large_gate.png</IconFilename>
+            <IconFilename>data/ui/2kimages/main/3dicons/icon_large_gate.png</IconFilename>
           </Standard>
           <Blocking>
             <HidePropsRadius>0</HidePropsRadius>
@@ -284,7 +377,7 @@
           <Standard>
             <GUID>2143505406</GUID>
             <Name>Industrial Barrier Gate</Name>
-            <IconFilename>data/ui/2kimages/main/3dicons/khobs/icon_barrier_gate.png</IconFilename>
+            <IconFilename>data/ui/2kimages/main/3dicons/icon_barrier_gate.png</IconFilename>
           </Standard>
           <Blocking>
             <HidePropsRadius>0</HidePropsRadius>
@@ -433,7 +526,7 @@
           <Standard>
             <GUID>2143505407</GUID>
             <Name>Industrial Barrier Gate Large</Name>
-            <IconFilename>data/ui/2kimages/main/3dicons/khobs/icon_large_barrier_gate.png</IconFilename>
+            <IconFilename>data/ui/2kimages/main/3dicons/icon_large_barrier_gate.png</IconFilename>
           </Standard>
           <Blocking>
             <HidePropsRadius>0</HidePropsRadius>
@@ -579,65 +672,6 @@
     </ModOp>
   </Group>
 
-  <!-- START - Adding buildings to pools -->
-  <ModOp Type="add" GUID="368" Path="/Values/ItemEffectTargetPool/EffectTargetGUIDs">
-    <Item>
-      <GUID>2143505412</GUID>
-    </Item>
-    <Item>
-      <GUID>2143505414</GUID>
-    </Item>
-    <Item>
-      <GUID>2143505417</GUID>
-    </Item>
-    <Item>
-      <GUID>2143505418</GUID>
-    </Item>
-    <Item>
-      <GUID>2143505419</GUID>
-    </Item>
-    <Item>
-      <GUID>2143505420</GUID>
-    </Item>
-    <Item>
-      <GUID>2143505421</GUID>
-    </Item>
-    <Item>
-      <GUID>2143505422</GUID>
-    </Item>
-  </ModOp>
-  <!-- END - Adding buildings to pools -->
-
-  <!-- START - Adding working conditions -->
-  <ModOp Type="add" GUID="25000087" Path="/Values/WorkforceMenu/BoostableFactories" >
-    <Item>
-      <Factory>2143505417</Factory>
-    </Item>
-    <Item>
-      <Factory>2143505418</Factory>
-    </Item>
-    <Item>
-      <Factory>2143505419</Factory>
-    </Item>
-    <Item>
-      <Factory>2143505420</Factory>
-    </Item>
-    <Item>
-      <Factory>2143505421</Factory>
-    </Item>
-    <Item>
-      <Factory>2143505422</Factory>
-    </Item>
-  </ModOp>
-  <!-- END - Adding working conditions -->
-
-  <!-- Freight Station integration -->
-  <ModOp GUID="25000190" Type="addNextSibling" Path="Values/ConstructionCategory/BuildingList/Item[Building='1010360'][last()]">
-    <Item>
-      <Building>2143505416</Building>
-    </Item>
-  </ModOp>
-
   <ModOp GUID="25000192" Type="addNextSibling">
     <Asset>
       <Template>Text</Template>
@@ -655,16 +689,6 @@
           <GUID>2143505555</GUID>
           <Name>Factory Module Boostable Infotip</Name>
           <IconFilename>data/ui/jakob/icon_modular_factory_infotip.png</IconFilename>
-        </Standard>
-      </Values>
-    </Asset>
-    <Asset>
-      <Template>Text</Template>
-      <Values>
-        <Standard>
-          <GUID>2143505559</GUID>
-          <Name>Factory Train Logistic Infotip</Name>
-          <IconFilename>data/ui/2kimages/main/3dicons/ships/icon_preorder_train_01.png</IconFilename>
         </Standard>
       </Values>
     </Asset>
