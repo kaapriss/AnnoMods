@@ -1,6 +1,6 @@
 {
   "out": "${annoMods}/[Gameplay] New World SeatOfPower",
-  "Version": "1.2",
+  "Version": "1.3",
   "ModID": "new_world_seat_of_power",
   "IncompatibleIds": null,
   "LoadAfterIds": [
