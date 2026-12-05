@@ -1,0 +1,16 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1500303312</GUID>
+      <Text>&lt;font color='0xff817f87'&gt; Production en interne &lt;/font&gt;</Text>
+    </Text>
+    <Text>
+      <GUID>1500303316</GUID>
+      <Text>Produits alimentaires</Text>
+    </Text>
+    <Text>
+      <GUID>1500303329</GUID>
+      <Text>Produits de boissons</Text>
+    </Text>
+  </ModOp>
+</ModOps>

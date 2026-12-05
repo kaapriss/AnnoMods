@@ -1,0 +1,50 @@
+{
+  "Version": "1.0",
+  "ModID": "general_palace_kurila",
+  "DeprecateIds": [],
+  "LoadAfterIds": [],
+  "IncompatibleIds": null,
+  "ModDependencies": null,
+  "Category": {
+    "English": "Shared",
+    "Chinese": "Shared",
+    "French": "Shared",
+    "German": "Shared",
+    "Italian": "Shared",
+    "Japanese": "Shared",
+    "Korean": "Shared",
+    "Polish": "Shared",
+    "Russian": "Shared",
+    "Spanish": "Shared",
+    "Taiwanese": "Shared"
+  },
+  "ModName": {
+    "Chinese": "General Palace (Kurila)",
+    "English": "General Palace (Kurila)",
+    "French": "General Palace (Kurila)",
+    "German": "General Palace (Kurila)",
+    "Italian": "General Palace (Kurila)",
+    "Japanese": "General Palace (Kurila)",
+    "Korean": "General Palace (Kurila)",
+    "Polish": "General Palace (Kurila)",
+    "Russian": "General Palace (Kurila)",
+    "Spanish": "General Palace (Kurila)",
+    "Taiwanese": "General Palace (Kurila)"
+  },
+  "Description": {
+    "English": "file::README.md",
+    "German": "file::README.md",
+    "Chinese": "file::README.md",
+    "French": "file::README.md",
+    "Italian": "file::README.md",
+    "Japanese": "file::README.md",
+    "Korean": "file::README.md",
+    "Polish": "file::README.md",
+    "Russian": "file::README.md",
+    "Spanish": "file::README.md",
+    "Taiwanese": "file::README.md"
+  },
+  "KnownIssues": null,
+  "CreatorName": "Kurila",
+  "CreatorContact": "https://discord.gg/YTQGDFK"
+}
