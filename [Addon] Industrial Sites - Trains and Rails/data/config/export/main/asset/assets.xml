@@ -97,6 +97,7 @@
 2143506083 - intermediate moderate 4.0 - Unlock Caoutchouc Import Freight - Trigger
 2143506084 - intermediate moderate 4.0  - Unhide Chemical Pools - Trigger
 2143506085 - intermediate moderate 4.0 - Unlock Halfed Factories - Trigger
+2143506095 - intermediate moderate 2.1 - Unlock Freight Station Ornaments
 -->
 <ModOps>
   <Include File="company.include.xml" />

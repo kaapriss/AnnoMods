@@ -9,7 +9,7 @@
       <Text>Ein zentraler Frachtbahnhof zum Be- und Entladen von Waren. Erweiterbar mit Modulen.</Text>
     </Text>
     <Text>
-      <GUID>2143505414</GUID>      
+      <GUID>2143505414</GUID>
       <Text>Güterbahnhof: Verwaltung</Text>
     </Text>
     <Text>
@@ -18,7 +18,7 @@
     </Text>
     <Text>
       <GUID>2143505416</GUID>
-      <Text></Text>
+      <Text />
     </Text>
     <Text>
       <GUID>2143505417</GUID>
@@ -39,6 +39,11 @@
     <Text>
       <GUID>2143505421</GUID>
       <Text>Frachtexportdock: Brillen</Text>
+    </Text>
+    <Text>
+      <!-- TODO translation -->
+      <GUID>2143506094</GUID>
+      <Text>Rail Junction</Text>
     </Text>
   </ModOp>
 </ModOps>

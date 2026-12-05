@@ -18,7 +18,7 @@
     </Text>
     <Text>
       <GUID>2143505416</GUID>
-      <Text></Text>
+      <Text />
     </Text>
     <Text>
       <GUID>2143505417</GUID>
@@ -39,6 +39,11 @@
     <Text>
       <GUID>2143505421</GUID>
       <Text>貨物輸出ドック:眼鏡</Text>
+    </Text>
+    <Text>
+      <!-- TODO translation -->
+      <GUID>2143506094</GUID>
+      <Text>Rail Junction</Text>
     </Text>
   </ModOp>
 </ModOps>
