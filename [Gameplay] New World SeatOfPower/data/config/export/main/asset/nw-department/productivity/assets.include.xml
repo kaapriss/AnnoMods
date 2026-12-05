@@ -1,0 +1,1634 @@
+<ModOps>
+
+  <!-- START - LAND REFORM ACT -->
+  <Group>
+    <!-- START ADD BUFFS - LAND REFORM ACT (Productivity_Decree1) -->
+    <ModOp GUID="269193" Type="add" Path="/Values/EffectContainer/Effects/">
+      <Item>
+        <Effect>2143505033</Effect>
+      </Item>
+    </ModOp>
+    <!-- END ADD BUFFS -->
+
+    <!-- START FORWARDBUFF - LAND REFORM ACT -->
+    <ModOp GUID="269198" Type="addNextSibling">
+      <Asset>
+        <Template>ForwardBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505033</GUID>
+            <Name>Productivity - New World Decree Buff 1 Forward</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <Buff />
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500303313</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <EffectForward>
+            <ForwardEffect>2143505034</ForwardEffect>
+            <ForwardEffectRange>15</ForwardEffectRange>
+          </EffectForward>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END FORWARDBUFF -->
+
+    <!-- START EFFECTCONTAINER - LAND REFORM ACT -->
+    <ModOp GUID="269365" Type="addNextSibling">
+      <Asset>
+        <Template>EffectContainer</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505034</GUID>
+            <Name>Productivity - New World Decree 1 Buff Container</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <EffectContainer>
+            <Effects>
+              <Item>
+                <Effect>2143505036</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505037</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505038</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505039</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505040</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505041</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505042</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505043</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505044</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505045</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505046</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505047</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505140</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505141</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505142</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505143</Effect>
+              </Item>
+            </Effects>
+            <EffectUsedForInfoTip>2143505035</EffectUsedForInfoTip>
+          </EffectContainer>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END -->
+
+    <!-- START GUILDHOUSEBUFF BUFF INFOTIP - LAND REFORM ACT -->
+    <ModOp GUID="269366" Type="addNextSibling">
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505035</GUID>
+            <Name>Productivity - New World Decree 1 Buff Infotip</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>190011</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>120041</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010251</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010253</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010255</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>120034</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>120031</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010252</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010254</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>114369</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010192</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010195</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010193</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5385</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>120036</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5384</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5401</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5383</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5386</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END BUFF INFOTIP -->
+
+    <!-- START GUILDHOUSEBUFF - LAND REFORM ACT -->
+    <ModOp GUID="269191" Type="addNextSibling">
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505036</GUID>
+            <Name>Productivity - New World  Decree 1 Buff_01</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301926</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>120041</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505037</GUID>
+            <Name>Productivity - New World Decree 1 Buff_02</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301928</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010251</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505038</GUID>
+            <Name>Productivity - New World Decree 1 Buff_03</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301929</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010253</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505039</GUID>
+            <Name>Productivity - New World Decree 1 Buff_04</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301930</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010255</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505040</GUID>
+            <Name>Productivity - New World Decree 1 Buff_05</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>25020</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>114369</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505041</GUID>
+            <Name>Productivity - New World Decree 1 Buff_06</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301927</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>120034</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505042</GUID>
+            <Name>Productivity - New World Decree 1 Buff_07</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301933</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>120031</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505043</GUID>
+            <Name>Productivity - New World Decree 1 Buff_08</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301931</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010252</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505044</GUID>
+            <Name>Productivity - New World Decree 1 Buff_09</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301932</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010254</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505045</GUID>
+            <Name>Productivity - New World Decree 1 Buff_10</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>101269</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010193</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5385</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505046</GUID>
+            <Name>Productivity - New World Decree 1 Buff_11</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>101272</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>120036</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505047</GUID>
+            <Name>Productivity - New World Decree 1 Buff_12</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>5457</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>5384</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5401</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505140</GUID>
+            <Name>Productivity - New World Decree 1 Buff_13</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>25128</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010192</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505141</GUID>
+            <Name>Productivity - New World Decree 1 Buff_14</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>25019</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010195</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505142</GUID>
+            <Name>Productivity - New World Decree 1 Buff_15</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301934</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>5383</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505143</GUID>
+            <Name>Productivity - New World Decree 1 Buff_16</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_agricultural_subsidy.png</IconFilename>
+            <InfoDescription>269415</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500301935</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269198</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>5386</Product>
+                <AdditionalOutputCycle>2</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END -->
+
+  </Group>
+  <!-- END - LAND REFORM ACT -->
+
+  <!-- START - SKILLED LABOUR ACT -->
+  <Group>
+    <!-- START ADD BUFFS - SKILLED LABOUR ACT (Productivity_Decree2) -->
+    <ModOp GUID="279501" Type="add" Path="/Values/EffectContainer/Effects/">
+      <Item>
+        <Effect>2143505048</Effect>
+      </Item>
+    </ModOp>
+    <!-- END ADD BUFFS -->
+
+    <!-- START FORWARDBUFF - SKILLED LABOUR ACT -->
+    <ModOp GUID="280094" Type="addNextSibling">
+      <Asset>
+        <Template>ForwardBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505048</GUID>
+            <Name>Productivity - New World Decree Buff 3 Forward</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <Buff />
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500303313</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <EffectForward>
+            <ForwardEffect>2143505049</ForwardEffect>
+            <ForwardEffectRange>15</ForwardEffectRange>
+          </EffectForward>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END FORWARDBUFF -->
+
+    <!-- START EFFECTCONTAINER - SKILLED LABOUR ACT -->
+    <ModOp GUID="25650" Type="addNextSibling">
+      <Asset>
+        <Template>EffectContainer</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505049</GUID>
+            <Name>Productivity - New World Decree 3 Buff Container</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <EffectContainer>
+            <Effects>
+              <Item>
+                <Effect>2143505051</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505052</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505053</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505054</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505055</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505056</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505057</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505058</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505059</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505060</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505061</Effect>
+              </Item>
+              <Item>
+                <Effect>2143505062</Effect>
+              </Item>
+            </Effects>
+            <EffectUsedForInfoTip>2143505050</EffectUsedForInfoTip>
+          </EffectContainer>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END -->
+
+    <!-- START GUILDHOUSEBUFF BUFF INFOTIP -->
+    <ModOp GUID="269366" Type="addNextSibling">
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505050</GUID>
+            <Name>Productivity - New World Decree 3 Buff Infotip</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>193771</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010226</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>840</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>838</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>1010566</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>135186</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>135130</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>135150</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5392</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5390</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5395</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+              <Item>
+                <Product>5391</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END BUFF INFOTIP -->
+
+    <!-- START GUILDHOUSEBUFF - SKILLED LABOUR ACT -->
+    <ModOp GUID="25638" Type="addNextSibling">
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505051</GUID>
+            <Name>Productivity - New World Decree 3 Buff_01</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1345</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010226</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505052</GUID>
+            <Name>Productivity - New World Decree 3 Buff_02</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1353</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>840</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505053</GUID>
+            <Name>Productivity - New World Decree 3 Buff_03</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>835</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>838</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505054</GUID>
+            <Name>Productivity - New World Decree 3 Buff_04</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1010561</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010566</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505055</GUID>
+            <Name>Productivity - New World Decree 3 Buff_05</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>135185</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>135186</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505056</GUID>
+            <Name>Productivity - New World Decree 3 Buff_06</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>135134</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>135130</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505057</GUID>
+            <Name>Productivity - New World Decree 3 Buff_07</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>135224</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>135150</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505058</GUID>
+            <Name>Productivity - New World Decree 3 Buff_07</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>5828</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>5392</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505059</GUID>
+            <Name>Productivity - New World Decree 3 Buff_08</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>5659</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>5390</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505060</GUID>
+            <Name>Productivity - New World Decree 3 Buff_10</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>5862</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>5395</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505061</GUID>
+            <Name>Productivity - New World Decree 3 Buff_11</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>5658</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>5391</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505062</GUID>
+            <Name>Productivity - New World Decree 3 Buff_12</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>6080</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010219</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END -->
+  </Group>
+
+  <!-- Jakob's New World Cities Support -->
+  <Group Condition="#jakob_new_world_cities">
+    <ModOp GUID="2143505050" Type="add" Path="/Values/FactoryUpgrade/AdditionalOutput/">
+      <Item>
+        <Product>1010218</Product>
+        <AdditionalOutputCycle>3</AdditionalOutputCycle>
+        <Amount>1</Amount>
+      </Item>
+    </ModOp>
+
+    <ModOp GUID="25638" Type="addNextSibling">
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505063</GUID>
+            <Name>Productivity - New World Decree 3 Buff_13</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_manufacturing_reform.png</IconFilename>
+            <InfoDescription>269438</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500010700</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269195</TextOverride>
+          </Text>
+          <FactoryUpgrade>
+            <AdditionalOutput>
+              <Item>
+                <Product>1010218</Product>
+                <AdditionalOutputCycle>3</AdditionalOutputCycle>
+                <Amount>1</Amount>
+              </Item>
+            </AdditionalOutput>
+          </FactoryUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp GUID="2143505049" Type="add" Path="/Values/EffectContainer/Effects/">
+      <Item>
+        <Effect>2143505063</Effect>
+      </Item>
+    </ModOp>
+
+    <ModOp GUID="2143505050" Type="add" Path="/Values/FactoryUpgrade/AdditionalOutput/">
+      <Item>
+        <Product>1010219</Product>
+        <AdditionalOutputCycle>3</AdditionalOutputCycle>
+        <Amount>1</Amount>
+      </Item>
+    </ModOp>
+  </Group>
+  <!-- END - SKILLED LABOUR ACT -->
+
+  <!-- START - GALVANIC GRANTS ACT -->
+  <Group>
+    <!-- START ADD BUFFS - GALVANIC GRANTS ACT (Productivity_Decree4)
+    <ModOp GUID="269196" Type="add" Path="/Values/EffectContainer/Effects/">
+      <Item>
+        <Effect>2143505064</Effect>
+      </Item>
+    </ModOp> -->
+    <!-- END ADD BUFFS -->
+
+    <!-- START FORWARDBUFF - GALVANIC GRANTS ACT -->
+    <ModOp GUID="269205" Type="addNextSibling">
+      <Asset>
+        <Template>ForwardBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505064</GUID>
+            <Name>Productivity - New World Decree Buff 4 Forward</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_efficiency_program.png</IconFilename>
+            <InfoDescription>269437</InfoDescription>
+          </Standard>
+          <Buff />
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500303313</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269196</TextOverride>
+          </Text>
+          <EffectForward>
+            <ForwardEffect>2143505065</ForwardEffect>
+            <ForwardEffectRange>15</ForwardEffectRange>
+          </EffectForward>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END FORWARDBUFF -->
+
+    <!-- START GUILDHOUSEBUFF - GALVANIC GRANTS ACT -->
+    <ModOp GUID="269201" Type="addNextSibling">
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505065</GUID>
+            <Name>Productivity - New World Decree 4 Buff</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_efficiency_program.png</IconFilename>
+            <InfoDescription>269437</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>193875</GUID>
+              </Item>
+              <Item>
+                <GUID>194028</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269196</TextOverride>
+          </Text>
+          <FactoryUpgrade />
+          <BuildingUpgrade />
+          <Buff />
+          <CultureUpgrade />
+          <ModuleOwnerUpgrade />
+          <IncidentInfectableUpgrade />
+          <PowerplantUpgrade />
+          <IndustrializableUpgrade>
+            <ElectricityBoostUpgrade>
+              <Value>50</Value>
+              <Percental>1</Percental>
+            </ElectricityBoostUpgrade>
+          </IndustrializableUpgrade>
+          <ItemContainerUpgrade />
+          <IncidentInfluencerUpgrade />
+          <IrrigationUpgrade />
+          <EcoSystemProviderUpgrade />
+          <ResourceUpgrade />
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END -->
+
+    <ModOp GUID="193875" Type="add" Path="Values/ItemEffectTargetPool/EffectTargetGUIDs/">
+			<Item>
+				<GUID>101261</GUID><!--factory_colony01_01 (Timber Factory)-->
+			</Item>
+			<Item>
+				<GUID>101265</GUID><!--factory_colony01_02 (Sailcloth Factory)-->
+			</Item>
+			<Item>
+				<GUID>1010318</GUID><!--factory_colony01_03 (Cotton Cloth Processing)-->
+			</Item>
+			<Item>
+				<GUID>101267</GUID><!--factory_colony01_04 (Clay Pit)-->
+			</Item>
+			<Item>
+				<GUID>101268</GUID><!--factory_colony01_05 (Brick Factory)-->
+			</Item>
+			<Item>
+				<GUID>101415</GUID><!--factory_colony01_06 (Felt Maker)-->
+			</Item>
+			<Item>
+				<GUID>101273</GUID><!--factory_colony01_07 (Bombin Maker)-->
+			</Item>
+			<Item>
+				<GUID>1010340</GUID><!--food_colony01_01 (Rum Maker)-->
+			</Item>
+			<Item>
+				<GUID>1010341</GUID><!--food_colony01_02 (Chocolate Maker)-->
+			</Item>
+			<Item>
+				<GUID>101252</GUID><!--food_colony01_03 (Coffee Maker)-->
+			</Item>
+			<Item>
+				<GUID>101264</GUID><!--food_colony01_04 (Fried Banana Maker)-->
+			</Item>
+			<Item>
+				<GUID>101271</GUID><!--food_colony01_05 (Burrito Maker)-->
+			</Item>
+			<Item>
+				<GUID>1010561</GUID><!--heavy_colony01_01 (Oil Heavy Industry)-->
+			</Item>
+			<Item>
+				<GUID>1010317</GUID><!--processing_colony01_01 (Sugar Processing)-->
+			</Item>
+			<Item>
+				<GUID>101266</GUID><!--processing_colony01_02 (Poncho Maker)-->
+			</Item>
+			<Item>
+				<GUID>101296</GUID><!--processing_colony01_03 (Inlay Processing)-->
+			</Item>
+			<Item>
+				<GUID>1010342</GUID><!--workshop_colony01_01 (Cigars Workshop)-->
+			</Item>
+			<Item>
+				<GUID>101311</GUID><!--mining_colony01_01 (Gold Ore Mine)-->
+			</Item>
+			<Item>
+				<GUID>1345</GUID><!--heavy_03 (Coal Heavy Industry) Colony01 -->
+			</Item>
+			<Item>
+				<GUID>835</GUID><!--factory_colony01_10 (Aluminium Smelter)-->
+			</Item>
+			<Item>
+				<GUID>435</GUID>
+			</Item>
+    </ModOp>
+  </Group>
+  <!-- END - GALVANIC GRANTS ACT -->
+
+  <!-- START - FACTORY INSPECTION ACT -->
+  <Group>
+    <!-- START ADD BUFFS - FACTORY INSPECTION ACT (Productivity_Decree2)
+    <ModOp GUID="269194" Type="add" Path="/Values/EffectContainer/Effects/">
+      <Item>
+        <Effect>2143505066</Effect>
+      </Item>
+    </ModOp> -->
+    <!-- END ADD BUFFS -->
+
+    <!-- START FORWARDBUFF - FACTORY INSPECTION ACT -->
+    <ModOp GUID="269203" Type="addNextSibling">
+      <Asset>
+        <Template>ForwardBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505066</GUID>
+            <Name>Productivity - New World Decree Buff 2 Forward</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_professional_development.png</IconFilename>
+            <InfoDescription>269436</InfoDescription>
+          </Standard>
+          <Buff />
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500303313</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269194</TextOverride>
+          </Text>
+          <EffectForward>
+            <ForwardEffect>2143505067</ForwardEffect>
+            <ForwardEffectRange>15</ForwardEffectRange>
+          </EffectForward>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END FORWARDBUFF -->
+
+    <!-- START GUILDHOUSEBUFF - FACTORY INSPECTION ACT -->
+    <ModOp GUID="269199" Type="addNextSibling">
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505067</GUID>
+            <Name>Productivity - New World Decree 2 Buff</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_professional_development.png</IconFilename>
+            <InfoDescription>269436</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>6000018</GUID>
+              </Item>
+              <Item>
+                <GUID>194027</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269194</TextOverride>
+          </Text>
+          <FactoryUpgrade />
+          <BuildingUpgrade>
+            <WorkforceAmountUpgrade>
+              <Value>-50</Value>
+              <Percental>1</Percental>
+            </WorkforceAmountUpgrade>
+          </BuildingUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END -->
+  </Group>
+  <!-- END - FACTORY INSPECTION ACT -->
+
+  <!-- START - UNION SUBSIDIES ACT -->
+  <Group>
+    <!-- START ADD BUFFS - UNION SUBSIDIES ACT (Productivity_Decree5)
+    <ModOp GUID="269197" Type="add" Path="/Values/EffectContainer/Effects/">
+      <Item>
+        <Effect>2143505068</Effect>
+      </Item>
+    </ModOp> -->
+    <!-- END ADD BUFFS -->
+
+    <!-- START GUILDHOUSEBUFF - UNION SUBSIDIES ACT -->
+    <ModOp GUID="269202" Type="addNextSibling">
+      <Asset>
+        <Template>GuildhouseBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>2143505068</GUID>
+            <Name>Productivity - New World Decree 5 Buff</Name>
+            <IconFilename>data/ui/2kimages/main/3dicons/palace/icon_union_impulse.png</IconFilename>
+            <InfoDescription>269439</InfoDescription>
+          </Standard>
+          <ItemEffect>
+            <EffectTargets>
+              <Item>
+                <GUID>1500303313</GUID>
+              </Item>
+            </EffectTargets>
+          </ItemEffect>
+          <Text>
+            <TextOverride>269197</TextOverride>
+          </Text>
+          <FactoryUpgrade />
+          <BuildingUpgrade />
+          <Buff />
+          <CultureUpgrade />
+          <ModuleOwnerUpgrade />
+          <IncidentInfectableUpgrade />
+          <PowerplantUpgrade />
+          <IndustrializableUpgrade />
+          <ItemContainerUpgrade>
+            <SocketCountUpgrade>
+              <Value>1</Value>
+            </SocketCountUpgrade>
+          </ItemContainerUpgrade>
+          <IncidentInfluencerUpgrade />
+          <IrrigationUpgrade />
+          <EcoSystemProviderUpgrade />
+          <ResourceUpgrade />
+        </Values>
+      </Asset>
+    </ModOp>
+    <!-- END -->
+  </Group>
+  <!-- END - UNION SUBSIDIES ACT -->
+</ModOps>

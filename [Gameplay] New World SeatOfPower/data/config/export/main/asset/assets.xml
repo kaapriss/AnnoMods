@@ -268,14 +268,14 @@ PRODUCT
 -->
 
 <ModOps>
-  <Include File="../../../../khobs/triggers/assets.include.xml" />
-  <Include File="../../../../khobs/nw-palace/assets.include.xml" />
-  <Include File="../../../../khobs/nw-department/assets.include.xml" />
-  <Include File="../../../../khobs/nw-department/administration/assets.include.xml" />
-  <Include File="../../../../khobs/nw-department/culture/assets.include.xml" />
-  <Include File="../../../../khobs/nw-department/productivity/assets.include.xml" />
-  <Include File="../../../../khobs/nw-department/service/assets.include.xml" />
-  <Include File="../../../../khobs/nw-department/trade/assets.include.xml" />
+  <Include File="./triggers/assets.include.xml" />
+  <Include File="./nw-palace/assets.include.xml" />
+  <Include File="./nw-department/assets.include.xml" />
+  <Include File="./nw-department/administration/assets.include.xml" />
+  <Include File="./nw-department/culture/assets.include.xml" />
+  <Include File="./nw-department/productivity/assets.include.xml" />
+  <Include File="./nw-department/service/assets.include.xml" />
+  <Include File="./nw-department/trade/assets.include.xml" />
 
   <!-- New World Tourism Compatibility -->
   <Group Condition="#FamTaubeLexy_NewWorldHotels">
